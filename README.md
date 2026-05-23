@@ -1,0 +1,1 @@
+# namastays-trek-assets
